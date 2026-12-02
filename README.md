@@ -23,6 +23,8 @@ below that says "live" happened on Monad testnet (chain **10143**) on the date
 given. Everything that has not happened says so, in
 [Status and limits](#status-and-limits).
 
+**Write-ups:** [Sente: hand your trading strategy to an AI agent that can't break its limits](https://ignaciopastorsanchez.com/blog/sente-ai-trading-agents-on-monad) · [Spending mandates for agents: the wallet can never raise its own limit](https://ignaciopastorsanchez.com/blog/privy-spending-mandates-key-quorums) · [Project page](https://ignaciopastorsanchez.com/projects/sente)
+
 ## Try it
 
 The live deployment was taken down on 2026-11-11, after the hackathon judging.
